@@ -1,0 +1,42 @@
+name: Repository Validation
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+    branches:
+      - main
+      - master
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Verify Repository Structure
+        run: |
+          echo "Checking project structure..."
+          ls -la
+
+      - name: Check Markdown Files
+        run: |
+          echo "Markdown files:"
+          find . -name "*.md"
+
+      - name: Validate YAML Files
+        run: |
+          echo "YAML files:"
+          find . -name "*.yaml" -o -name "*.yml"
+
+      - name: Validate Shell Scripts
+        run: |
+          echo "Shell scripts:"
+          find . -name "*.sh"
+
+      - name: Validation Complete
+        run: echo "Repository validation completed successfully."

@@ -1,0 +1,120 @@
+# ============================
+# Operating System Files
+# ============================
+.DS_Store
+Thumbs.db
+
+# ============================
+# Node.js
+# ============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================
+# Build Output
+# ============================
+build/
+dist/
+coverage/
+
+# ============================
+# Environment Variables
+# ============================
+.env
+.env.*
+!.env.example
+
+# ============================
+# Logs
+# ============================
+logs/
+*.log
+
+# ============================
+# IDE & Editor
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================
+# Docker
+# ============================
+docker-compose.override.yml
+
+# ============================
+# Terraform
+# ============================
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+terraform.tfvars.json
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# ============================
+# Kubernetes
+# ============================
+*.kubeconfig
+
+# ============================
+# Jenkins
+# ============================
+.jenkins/
+
+# ============================
+# SonarQube
+# ============================
+.scannerwork/
+
+# ============================
+# Dependency Check
+# ============================
+dependency-check-report.*
+
+# ============================
+# Trivy Reports
+# ============================
+trivy-report.*
+trivy-results.*
+
+# ============================
+# Test Reports
+# ============================
+reports/
+test-results/
+
+# ============================
+# Archives
+# ============================
+*.zip
+*.tar
+*.gz
+
+# ============================
+# Temporary Files
+# ============================
+tmp/
+temp/
+*.tmp
+*.bak
+
+# ============================
+# Secrets & Keys
+# ============================
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+*.kube
+*.secret
+secrets/
